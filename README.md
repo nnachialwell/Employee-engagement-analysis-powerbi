@@ -110,7 +110,7 @@ I am transitioning into Data Analytics with a passion for transforming data into
 
 I'm open to opportunities where I can contribute to solving real business problems through data.
 
-Let's connect!**
+Let's connect
 
 LinkedIn: (https://www.linkedin.com/in/nnachi-alwell/)
 Email: nnachialwell@gmail.com
