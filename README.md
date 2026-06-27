@@ -17,7 +17,8 @@ This project answers three key business questions:
 2. Are there noticeable satisfaction patterns across departments and employee roles?
 3. What actions should leadership take to improve employee engagement?
 
-Dashboard Preview
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/01d2f5be-b692-4bf2-820f-3cec7431c248" />
+
 
 Tools & Technologies
 
